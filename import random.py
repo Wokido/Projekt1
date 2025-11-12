@@ -1,3 +1,11 @@
+'''
+import random.PY: Ett spel där man gissar ett hemligt number.
+
+__author__  = "Lukas Garpö"
+__version__ = "1.0.0"
+__email__   = "Lukas.Garpö@elev.ga.dbgy.se"
+'''
+
 import random
 from COLORS import bcolors
 
